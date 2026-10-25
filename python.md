@@ -8,8 +8,8 @@ Google Python Style의 가독성·명시성 원칙과 OpenAI·Anthropic Python S
 
 ```text
 runtime/target: Python 3.14
-Ruff 0.16.2, target-version py314, line-length 88
-mypy 2.3.0, python_version 3.14, strict
+Ruff 0.17.2, target-version py314, line-length 88
+mypy 2.4.0, python_version 3.14, strict
 ```
 
 표준은 현재 stable 최신인 Python 3.14를 분석 target으로 고정한다. mypy 2.x는 3.10 이상

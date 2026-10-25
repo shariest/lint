@@ -3,7 +3,7 @@
 def isAndroid = plugins.hasPlugin('com.android.application') || plugins.hasPlugin('com.android.library')
 
 dependencies {
-    errorprone 'com.google.errorprone:error_prone_core:2.50.0'
+    errorprone 'com.google.errorprone:error_prone_core:2.51.0'
 }
 
 if (isAndroid) {
@@ -17,7 +17,7 @@ spotless {
     java {
         target isAndroid ? senaJavaSources : ['src/main/java/**/*.java', 'src/test/java/**/*.java']
         targetExclude 'src/main/generated/**', 'build/**'
-        palantirJavaFormat('2.96.0')
+        palantirJavaFormat('2.102.0')
         formatAnnotations()
         trimTrailingWhitespace()
         endWithNewline()

@@ -133,14 +133,14 @@ formatter, lint, type check는 생략하지 않는다.
 | --- | --- |
 | Spotless Gradle | `8.8.0` |
 | ktlint | `1.8.0` |
-| Palantir Java Format | `2.96.0` |
-| Error Prone Gradle / core | `5.1.0` / `2.50.0` |
+| Palantir Java Format | `2.102.0` |
+| Error Prone Gradle / core | `5.1.0` / `2.51.0` |
 | Android Lint | 소비 프로젝트의 AGP 번들 사용 (`9.4.1` 검증) |
 | ESLint / typescript-eslint | lockfile의 `10.5.0` / `8.61.1` |
 | Prettier | `3.9.6` |
 | pnpm | `10.32.1` |
-| Ruff | `0.16.2` |
-| mypy | `2.3.0` |
+| Ruff | `0.17.2` |
+| mypy | `2.4.0` |
 | Rust | `1.97.1`, edition/style edition 2024 |
 
 기존 프로젝트이므로 무조건 최신 버전으로 올리지 않는다. 공식 release와 Java 25,

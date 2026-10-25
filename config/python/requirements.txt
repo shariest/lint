@@ -1,5 +1,5 @@
 # The checked code targets Python 3.14, and the lint environment runs on the
 # same version. mypy 2.x only accepts a Python 3.10+ analysis target, so the
 # 3.14 target lets the standard track the current mypy 2.x line.
-ruff==0.16.2
-mypy==2.3.0
+ruff==0.17.2
+mypy==2.4.0
