@@ -1,6 +1,6 @@
 # 공통 Gradle lint CLI가 composite 의존성에도 정책을 적용
 
-- 상태: in-progress
+- 상태: done (01aa6a5, 2026-12-04)
 - 발견: 2026-12-04, license 저장소에서 공통 Java lint 진입점 검증
 - 영역: Gradle CLI 초기화 스크립트
 
@@ -22,3 +22,8 @@ sena-notification SDK가 각자 정상 빌드되지만 이 진입점에서는 SD
 
 CLI 초기화 스크립트는 대상 루트에만 settings 어댑터를 연결한다. 각 빌드가 직접 선택한 settings 정책은 해당 빌드에서
 계속 적용한다. `tests/kotlin.sh`에서 두 초기화 진입점으로 composite 의존성의 빌드가 성공하는지 확인한다.
+
+## 검증 (2026-12-04)
+
+- `bash tests/kotlin.sh` 전체 통합 테스트를 통과했다. 공통 Gradle 및 호환 Kotlin 초기화 진입점 각각에서 수정 전에는 포함 빌드의 포맷 검사로 실패했고, 수정 후 두 명령 모두 포함 빌드를 정상 완료했다.
+- 라이선스 작업 트리에서 의존성 검증을 켠 채 `./docs/lint/scripts/lint.sh -t license-admin-ui`의 Java, Kotlin DSL, TypeScript, Python을 모두 통과했다. 라이선스 적용 커밋은 `29a9a50`이다.
