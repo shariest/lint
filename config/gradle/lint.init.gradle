@@ -1,5 +1,8 @@
 // Optional CLI entry point before install.sh has connected the settings adapter.
 def policy = new File(initscript.sourceFile.parentFile, 'lint.settings.gradle')
-gradle.settingsEvaluated { settings ->
-    settings.apply from: policy
+// The consuming repository owns this lint run. Composite dependencies own their build checks.
+if (gradle.parent == null) {
+    gradle.settingsEvaluated { settings ->
+        settings.apply from: policy
+    }
 }

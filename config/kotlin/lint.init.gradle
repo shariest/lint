@@ -1,5 +1,8 @@
 // Optional CLI entry point before install.sh has connected the settings adapter.
 def policy = new File(initscript.sourceFile.parentFile.parentFile, 'gradle/lint.settings.gradle')
-gradle.settingsEvaluated { settings ->
-    settings.apply from: policy
+// Keep the same composite scope as the shared CLI entry point.
+if (gradle.parent == null) {
+    gradle.settingsEvaluated { settings ->
+        settings.apply from: policy
+    }
 }

@@ -84,6 +84,18 @@ grep -q ':compileTestKotlin' "$WORK/output"
 check bash "$LINT"
 grep -q ':compileTestKotlin' "$WORK/output"
 check git diff --exit-code -- build.gradle.kts
+# Neither CLI init script formats sources in a separate included build.
+mkdir -p "$WORK/dependency/src/main/java/example"
+git -C "$WORK/dependency" init -q
+printf "rootProject.name = 'dependency'\n" >"$WORK/dependency/settings.gradle"
+printf "plugins { id 'java' }\n" >"$WORK/dependency/build.gradle"
+printf 'package example;\npublic class  Dependency {}\n' >"$WORK/dependency/src/main/java/example/Dependency.java"
+cp settings.gradle.kts "$WORK/consumer-settings"
+printf '\nincludeBuild("../dependency")\n' >>settings.gradle.kts
+for init_script in gradle kotlin; do
+    check ./gradlew --init-script "tools/lint rules/config/$init_script/lint.init.gradle" :dependency:build
+done
+mv "$WORK/consumer-settings" settings.gradle.kts
 # A new developer only clones the committed adapters and runs the normal build.
 git add .gitignore .gitmodules gradlew gradle.properties settings.gradle.kts build.gradle.kts src 'tools/lint rules'
 git -c user.name=Lint -c user.email=lint@example.invalid commit -qm 'adopt lint'
