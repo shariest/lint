@@ -131,17 +131,17 @@ formatter, lint, type check는 생략하지 않는다.
 
 | 영역 | 고정 버전 |
 | --- | --- |
-| Spotless Gradle | `8.8.0` |
+| Spotless Gradle | `8.12.0` |
 | ktlint | `1.8.0` |
-| Palantir Java Format | `2.96.0` |
-| Error Prone Gradle / core | `5.1.0` / `2.50.0` |
+| Palantir Java Format | `2.103.0` |
+| Error Prone Gradle / core | `5.2.0` / `2.54.0` |
 | Android Lint | 소비 프로젝트의 AGP 번들 사용 (`9.4.1` 검증) |
-| ESLint / typescript-eslint | lockfile의 `10.5.0` / `8.61.1` |
-| Prettier | `3.9.6` |
-| pnpm | `10.32.1` |
-| Ruff | `0.16.2` |
-| mypy | `2.3.0` |
-| Rust | `1.97.1`, edition/style edition 2024 |
+| ESLint / typescript-eslint | lockfile의 `10.17.0` / `8.76.0` |
+| Prettier | `3.10.3` |
+| pnpm | `12.29.0` |
+| Ruff | `0.17.8` |
+| mypy | `2.5.0` |
+| Rust | `1.100.1`, edition/style edition 2024 |
 
 기존 프로젝트이므로 무조건 최신 버전으로 올리지 않는다. 공식 release와 Java 25,
 TypeScript 6, Python 3.14 runtime, Rust MSRV 호환성을 확인하고 한 번에 한 도구군씩

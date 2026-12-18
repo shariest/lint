@@ -10,11 +10,11 @@
 - [Google Java Style Guide, `1809c769`](https://github.com/google/styleguide/blob/1809c769de31ba388c755ad15dd057a9ba8531fd/javaguide.html)
 - [Google TypeScript Style Guide, `1809c769`](https://github.com/google/styleguide/blob/1809c769de31ba388c755ad15dd057a9ba8531fd/tsguide.html)
 - [Google Python Style Guide, `1809c769`](https://github.com/google/styleguide/blob/1809c769de31ba388c755ad15dd057a9ba8531fd/pyguide.md)
-- [Google Error Prone 2.50.0](https://github.com/google/error-prone/releases/tag/v2.50.0)
+- [Google Error Prone 2.54.0](https://github.com/google/error-prone/releases/tag/v2.54.0)
 - [Google TypeScript Style 도구 GTS, `bd623c03`](https://github.com/google/gts/tree/bd623c03dc9f319b64564cac7478162734739599)
 - [Google Cloud Rust의 Clippy 개발·CI 규칙, `b7163bf3`](https://github.com/googleapis/google-cloud-rust/blob/b7163bf3f433a77fe92c2dacbfb20eb7ac456536/GEMINI.md)
-- [Spotless Gradle plugin 8.8.0](https://plugins.gradle.org/plugin/com.diffplug.spotless/8.8.0)
-- [Palantir Java Format 2.96.0](https://github.com/palantir/palantir-java-format/releases/tag/2.96.0)
+- [Spotless Gradle plugin 8.12.0](https://plugins.gradle.org/plugin/com.diffplug.spotless/8.12.0)
+- [Palantir Java Format 2.103.0](https://github.com/palantir/palantir-java-format/releases/tag/2.103.0)
 
 Google guide는 언어별 명명, 명시성, import, 타입 안전성 원칙의 기준으로 삼는다. Java 2칸
 들여쓰기·100자 및 TypeScript 세미콜론처럼 기존 SENA 관례와 직접 충돌하는 스타일은 그대로
@@ -31,7 +31,7 @@ Google guide는 언어별 명명, 명시성, import, 타입 안전성 원칙의 
 - [OpenAI Codex workspace lint 설정, `4ef836f8`](https://github.com/openai/codex/blob/4ef836f883c38ba6d39e6920f335ce6452b7de33/codex-rs/Cargo.toml)
 - [OpenAI Harness Engineering](https://openai.com/index/harness-engineering/)
 
-Java SDK의 Palantir Java Format 2.96.0, dry-run gate, javac `-Werror`를 직접 반영했다.
+Java SDK의 Palantir Java Format 2.103.0, dry-run gate, javac `-Werror`를 직접 반영했다.
 Error Prone은 OpenAI Java 공개 설정이 아니라 Google 도구를 SENA가 추가 선택한 것이다.
 TypeScript는 OpenAI의 현재 oxlint/oxfmt 전환을 확인했지만 기존 SENA 호환성을 우선해 ESLint와
 Prettier를 유지한다.
@@ -56,7 +56,7 @@ Java SDK의 Palantir formatting과 `-Werror`, Python SDK의 strict Pyright도 �
 - [Rust Style Guide](https://doc.rust-lang.org/style-guide/)
 - [rustfmt](https://github.com/rust-lang/rustfmt)
 - [Clippy](https://doc.rust-lang.org/clippy/)
-- [Rust 1.97.1 release](https://blog.rust-lang.org/2026/07/16/Rust-1.97.1/)
+- [Rust 1.100.1 release](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)
 
 ## Kotlin 공식 자료
 

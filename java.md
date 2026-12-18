@@ -14,10 +14,10 @@ Android 앱·라이브러리도 같은 규칙을 재사용한다. Android에서�
 processor는 유지한다. Android 전용 검사와 요구 환경은 [android.md](android.md)를 참고한다.
 
 ```text
-Spotless 8.8.0
-Palantir Java Format 2.96.0
-Error Prone Gradle plugin 5.1.0
-Error Prone core 2.50.0
+Spotless 8.12.0
+Palantir Java Format 2.103.0
+Error Prone Gradle plugin 5.2.0
+Error Prone core 2.54.0
 javac -Xlint:all,-processing -Werror
 ```
 

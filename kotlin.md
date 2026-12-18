@@ -6,7 +6,7 @@ Java에서 사용하는 Spotless에 ktlint를 연결하고, 소비 프로젝트�
 warning을 검사한다. 규칙과 버전은 `config/kotlin/`에만 두며 프로젝트마다 복사하지 않는다.
 
 ```text
-Spotless Gradle 8.8.0 (프로젝트에 이미 있으면 해당 plugin 재사용)
+Spotless Gradle 8.12.0 (프로젝트에 이미 있으면 해당 plugin 재사용)
 ktlint 1.8.0, ktlint_official
 4 spaces, max_line_length 120, UTF-8, LF
 allWarningsAsErrors = true, suppressWarnings = false

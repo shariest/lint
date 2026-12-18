@@ -13,11 +13,11 @@ first-party `*.rs`가 추가되면 Cargo manifest와 실제 fmt/Clippy gate가 �
 파일은 canonical 설정을 가리키는 상대 symlink로만 둔다.
 
 ```text
-Rust 1.97.1
+Rust 1.100.1
 edition = 2024
 rustfmt style_edition = 2024
 rustfmt max_width = 100, Unix newline
-Clippy MSRV = 1.97.1
+Clippy MSRV = 1.100.1
 ```
 
 Rust 공식 Style Guide와 rustfmt를 canonical formatting으로 사용하고, Clippy warning은 모두
@@ -40,7 +40,7 @@ Git이 추적하거나 아직 untracked인 first-party `*.rs`가 실제 workspac
 있다는 이유만으로 검사 대상으로 인정하지 않는다. `include_str!`처럼 `.rs` 파일을 코드가 아닌
 데이터 입력으로 사용하는 특수 사례도 dep-info에는 나타나므로 review에서 의도를 확인한다.
 Cargo metadata의 모든 workspace package는
-`edition = "2024"`와 `rust-version = "1.97.1"`을 명시해야 한다.
+`edition = "2024"`와 `rust-version = "1.100.1"`을 명시해야 한다.
 저장소 내부의 path dependency도 root workspace member여야 하며, 그렇지 않으면 workspace
 Clippy/test를 우회하는 crate로 간주해 실패한다.
 

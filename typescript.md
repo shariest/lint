@@ -30,7 +30,7 @@ typescript-eslint recommendedTypeChecked + projectService
 no-floating-promises(ignoreVoid: false) / no-misused-promises
 React Hooks recommended / React Refresh Vite
 ESLint --max-warnings 0
-Prettier 3.9.6
+Prettier 3.10.3
 TypeScript solution build: tsc -b
 ```
 
@@ -115,7 +115,7 @@ compiler API를 찾는다. TS 7로 빌드하는 프로젝트는 두 패키지를
 ```json
 {
   "devDependencies": {
-    "@typescript/native": "npm:typescript@^7.0.2",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   }
 }
